@@ -6,7 +6,7 @@ type: "knowledge"
 theme: "writing"
 owner: "Tim 05"
 priority: P0
-status: in-review
+status: draft
 ai_usage: "AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, contoh paragraf, dan variasi soal latihan; semua konsep, referensi, serta hasil uji pengguna diperiksa ke sumber asli (penerbit, PubMed Central) dan disunting langsung oleh penulis manusia."
 ---
 
@@ -95,8 +95,8 @@ flowchart TD
   T --> K2["Klaim pendukung 2"]
   T --> K3["Klaim pendukung 3"]
   K1 --> B["Bukti<br/>(data, temuan, kutipan relevan)"]
-  B --> W["Penalaran (Warrant)<br/>(mengapa bukti mendukung klaim)"]
-  W --> Q["Batasan (Qualifier)<br/>(seberapa yakin, berlaku di mana)"]
+  B --> W["Penalaran<br/>(mengapa bukti mendukung klaim)"]
+  W --> Q["Batasan<br/>(seberapa yakin, berlaku di mana)"]
   Q --> R["Sanggahan & tanggapan"]
 ```
 
@@ -120,6 +120,8 @@ flowchart TD
 
 > Beberapa penelitian menunjukkan bahwa AI generatif dapat meningkatkan **kualitas tulisan** mahasiswa, misalnya skor menulis yang lebih tinggi setelah latihan dengan ChatGPT *(klaim + bukti, sumber disebut di teks lengkap)*. Namun, kualitas tulisan belum tentu sama dengan **kemampuan menulis mandiri** *(penalaran)*, karena studi lain menemukan performa justru turun ketika bantuan AI dicabut *(sanggahan)*. Karena itu, AI lebih tepat dipakai sebagai pemberi umpan balik setelah mahasiswa menulis draf sendiri, bukan sebagai pengganti proses menulis *(klaim yang dibatasi)*.
 
+*(Catatan: Pada tulisan akademik nyata, penanda ilustratif seperti `*(sumber disebut di teks lengkap)*` dan frasa umum seperti *"studi lain menemukan..."* wajib diganti dengan sitasi terverifikasi format `(Penulis, Tahun)` sesuai panduan pada `K-W02`.)*
+
 ## Latihan dan uji pemahaman
 
 Kerjakan tiga soal berikut sebelum melihat kunci jawaban. Gunakan indikator di bawah untuk menilai ketepatan analisis Anda.
@@ -140,19 +142,20 @@ Kerjakan tiga soal berikut sebelum melihat kunci jawaban. Gunakan indikator di b
 ## Referensi terverifikasi
 
 - Booth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & FitzGerald, W. T. (2016). *The craft of research* (4th ed.). University of Chicago Press. ISBN 978-0-226-23973-6. Dipakai untuk: unsur argumen (klaim, alasan, bukti, warrant, *acknowledgment and response*), bab "Making Good Arguments".
-- Sollaci, L. B., & Pereira, M. G. (2004). The introduction, methods, results, and discussion (IMRAD) structure: A fifty-year survey. *Journal of the Medical Library Association, 92*(3), 364–371. https://pmc.ncbi.nlm.nih.gov/articles/PMC442179/ Dipakai untuk: sejarah dan adopsi struktur IMRaD.
+- Sollaci, L. B., & Pereira, M. G. (2004). The introduction, methods, results, and discussion (IMRAD) structure: A fifty-year survey. *Journal of the Medical Library Association, 92*(3), 364–367. https://pmc.ncbi.nlm.nih.gov/articles/PMC442179/ Dipakai untuk: sejarah dan adopsi struktur IMRaD.
 - Toulmin, S. E. (2003). *The uses of argument* (Updated ed.). Cambridge University Press. ISBN 0-521-82748-5 (edisi pertama 1958). Dipakai untuk: model argumen (claim, data, warrant, backing, qualifier, rebuttal).
 
 ## Catatan penggunaan AI dan etika
 
 - **Peran AI:** AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, contoh paragraf, dan variasi soal latihan.
 - **Pengecekan manusia:** keberadaan dan data terbitan ketiga referensi dicek ke laman penerbit, katalog perpustakaan, dan PubMed Central. Contoh angka (ρ = −0,78; n = 23) berasal dari survei capstone anggota tim (data agregat), bukan buatan AI. Seluruh kunci jawaban dan indikator penilaian diperiksa ulang oleh penulis manusia.
+- **Batasan:** Pola struktur IMRaD dan model argumen Toulmin merupakan panduan umum; format penulisan, gaya selingkung, serta kebijakan penggunaan AI tetap mengikuti ketentuan dosen pengampu atau jurnal tujuan.
 - **Data yang tidak dibagikan:** tidak ada data pribadi dalam artefak ini.
 
 ## Peer review, uji pengguna, dan refleksi
 
 - Kontributor: draf awal disusun oleh Grasella (L/C Tim 05) pada 6 Desember 2026; dilengkapi, diuji, dan dikirim oleh Faiq Fadhlul Bahri (Tim 05) pada 6 Desember 2026. Perubahan yang ditambahkan meliputi: (1) penjelasan pembeda antara *warrant* dan *backing*, (2) subbab daftar periksa argumen pada draf berbantuan AI agar terhubung langsung dengan praktik revisi di `C-W01` dan `S-W02`, (3) indikator penilaian pada setiap soal latihan, serta (4) penambahan Soal 3 untuk melatih identifikasi *qualifier* dan *rebuttal*.
-- Reviewer dari tim lain: Muhammad Rizqi Azhar (K-W02, Tim 06) — *menunggu review pada PR #38*.
+- Reviewer dari tim lain: Muhammad Rizqi Azhar (K-W02, Tim 06) — ditinjau pada 6 Desember 2026 di PR #38.
 - Bukti uji: 1 mahasiswa di luar Tim 05 (`U03`, izin dokumentasi anonim disetujui) membaca materi lalu mengerjakan Soal 1 dan Soal 2 tanpa melihat kunci. Hasilnya: pada Soal 1, penguji berhasil mengidentifikasi bahwa klaim sebab-akibat terlalu kuat dibanding bukti korelasi namun lupa menambahkan saran diksi pembatas (*qualifier*); pada Soal 2, penguji menjawab benar seluruhnya (`a` Pembahasan, `b` Hasil, `c` Pendahuluan). Bagian yang membingungkan: penguji sempat tertukar membedakan istilah *warrant* dan *backing* pada tabel unsur argumen serta menanyakan indikator penilaian untuk mengevaluasi jawabannya secara mandiri.
-- Temuan dan revisi: Menambahkan catatan penjelas perbedaan *warrant* (jembatan logika) vs. *backing* (teori/studi pendukung jembatan logika) tepat di bawah tabel Unsur Argumen, serta melengkapi indikator penilaian pada setiap kunci jawaban latihan dan menambah Soal 3.
+- Temuan dan revisi: (1) Berdasarkan uji pengguna `U03`, ditambahkan catatan pembeda *warrant* vs. *backing* di bawah tabel Unsur Argumen, indikator skor pada kunci latihan, serta Soal 3. (2) Berdasarkan *peer review* Rizqi (Tim 06), diperbaiki rentang halaman Sollaci & Pereira (2004) menjadi `364–367`, diselaraskan `status: draft` pada YAML agar sesuai `ARTIFACT_REGISTER.csv`, serta ditambahkan catatan sitasi terverifikasi pada *Contoh penerapan* dan poin *Batasan* pada catatan etika.
 - Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/38
