@@ -7,7 +7,7 @@ theme: "writing"
 owner: "Tim 05"
 priority: P0
 status: in-review
-ai_usage: "AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, contoh paragraf, dan variasi soal latihan; seluruh konsep, sitasi referensi, serta hasil uji pengguna diperiksa dan disunting langsung oleh penulis manusia."
+ai_usage: "AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, contoh paragraf, dan variasi soal latihan; semua konsep, referensi, serta hasil uji pengguna diperiksa ke sumber asli (penerbit, PubMed Central) dan disunting langsung oleh penulis manusia."
 ---
 
 ## Sasaran pembelajaran
@@ -16,7 +16,7 @@ Setelah mempelajari materi ini, peserta mampu:
 
 1. Menjelaskan fungsi setiap bagian utama karya ilmiah (pendahuluan, metode, hasil, pembahasan/kesimpulan) dan esai argumentatif.
 2. Mengidentifikasi unsur argumen dalam satu paragraf: **klaim**, **alasan/bukti**, **penalaran (warrant)**, **batasan (qualifier)**, dan **tanggapan atas sanggahan**.
-3. Memeriksa draf (termasuk draf yang dibantu AI) untuk menemukan klaim yang belum punya bukti, lompatan penalaran, atau generalisasi berlebihan.
+3. Memeriksa draf (termasuk draf yang dibantu AI) untuk menemukan klaim yang belum punya bukti atau penalaran.
 
 ## Masalah dan relevansi
 
@@ -25,7 +25,7 @@ Banyak mahasiswa bisa menghasilkan teks yang lancar, apalagi dengan bantuan AI, 
 - Tulisan berisi rangkaian informasi, bukan argumen: tidak jelas apa yang ingin dibuktikan.
 - Klaim besar tanpa bukti, atau bukti tanpa penjelasan mengapa bukti itu mendukung klaim.
 - Struktur antarbagian tidak nyambung: hasil tidak menjawab pertanyaan di pendahuluan.
-- Draf AI terlihat rapi, tetapi klaimnya tidak bisa ditelusuri ke sumber atau menyimpulkan sebab-akibat dari studi korelasional (lihat studi kasus [C-W01](../04-case-studies/03-04-01-c-w01.qmd)).
+- Draf AI terlihat rapi, tetapi klaimnya tidak bisa ditelusuri ke sumber (lihat case study [C-W01](../04-case-studies/03-04-01-c-w01.qmd)).
 
 Memahami struktur dan unsur argumen membantu mahasiswa menilai tulisannya sendiri, bukan hanya menilai apakah kalimatnya enak dibaca.
 
@@ -53,14 +53,14 @@ Model argumen Toulmin (2003) dan pengembangannya dalam *The Craft of Research* (
 
 | Unsur | Pertanyaan pembaca | Contoh |
 | --- | --- | --- |
-| **Klaim** (*claim*) | Apa yang ingin kamu buktikan? | "Memakai AI untuk menulis draf berkaitan dengan rendahnya rasa percaya diri menulis tanpa AI." |
+| **Klaim** | Apa yang ingin kamu buktikan? | "Memakai AI untuk menulis draf berkaitan dengan rendahnya rasa percaya diri menulis tanpa AI." |
 | **Alasan dan bukti** (*data/grounds*) | Apa dasarnya? | "Dalam survei 23 pengguna AI, korelasi keduanya ρ = −0,78." |
 | **Penalaran** (*warrant*) | Mengapa bukti itu mendukung klaim? | "Jika menulis draf terus dialihkan ke AI, mahasiswa jarang berlatih menyusun argumen sendiri." |
 | **Dukungan penalaran** (*backing*) | Mengapa penalaran itu bisa dipercaya? | "Studi eksperimen lain menunjukkan pola serupa saat bantuan AI dicabut." |
 | **Batasan** (*qualifier*) | Seberapa yakin? Berlaku di mana? | "…setidaknya pada sampel kecil mahasiswa ini, dan belum membuktikan sebab-akibat." |
 | **Sanggahan dan tanggapan** (*rebuttal*) | Bagaimana dengan pandangan lain? | "Bisa jadi mahasiswa yang memang kurang percaya diri lebih memilih AI. Survei ini tidak bisa memastikan arah hubungannya." |
 
-**Catatan perbedaan *warrant* dan *backing*:** *Warrant* adalah prinsip logika umum yang menghubungkan bukti spesifik ke klaim (jembatan logika), sedangkan *backing* adalah otoritas, teori, atau penelitian terdahulu yang memvalidasi bahwa prinsip jembatan logika tersebut memang berlaku. Argumen yang kuat tidak harus memuat semua unsur di setiap paragraf, tetapi **klaim, bukti, dan penalaran** sebaiknya selalu ada.
+**Catatan perbedaan *warrant* dan *backing*:** *Warrant* adalah prinsip jembatan logika yang menjelaskan mengapa bukti spesifik mendukung klaim, sedangkan *backing* adalah teori, otoritas, atau temuan studi lain yang memvalidasi bahwa prinsip jembatan logika tersebut memang berlaku. Argumen yang kuat tidak harus memuat semua unsur di setiap paragraf, tetapi **klaim, bukti, dan penalaran** sebaiknya selalu ada.
 
 ### 3. Daftar periksa argumen pada draf berbantuan AI
 
@@ -98,3 +98,61 @@ flowchart TD
   B --> W["Penalaran (Warrant)<br/>(mengapa bukti mendukung klaim)"]
   W --> Q["Batasan (Qualifier)<br/>(seberapa yakin, berlaku di mana)"]
   Q --> R["Sanggahan & tanggapan"]
+```
+
+*Gambar 1.* Tesis didukung beberapa klaim. Setiap klaim membutuhkan bukti dan penalaran, lalu diberi batasan serta tanggapan atas sanggahan. Diagram disusun tim berdasarkan model Toulmin (2003) dan Booth et al. (2016).
+
+## Contoh penerapan
+
+**Paragraf awal (draf dibantu AI):**
+
+> Penggunaan AI generatif sangat bermanfaat bagi mahasiswa. Banyak penelitian menunjukkan bahwa AI meningkatkan kemampuan menulis. Oleh karena itu, mahasiswa sebaiknya menggunakan AI dalam setiap tugas menulis.
+
+**Langkah analisis:**
+
+1. **Cari klaim.** Ada dua: "AI sangat bermanfaat" dan "mahasiswa sebaiknya memakai AI dalam setiap tugas".
+2. **Cari bukti.** "Banyak penelitian" tidak menyebut penelitian mana, jumlah sampel, atau apa yang diukur. Bukti belum ada.
+3. **Cari penalaran.** Tidak dijelaskan mengapa "kemampuan menulis meningkat" berarti "harus dipakai di *setiap* tugas".
+4. **Cari batasan.** Tidak ada; klaim berlaku untuk "setiap" tugas tanpa syarat.
+5. **Cari sanggahan.** Tidak ada; padahal ada penelitian yang menemukan dampak negatif bila AI dipakai tanpa batasan.
+
+**Paragraf hasil revisi:**
+
+> Beberapa penelitian menunjukkan bahwa AI generatif dapat meningkatkan **kualitas tulisan** mahasiswa, misalnya skor menulis yang lebih tinggi setelah latihan dengan ChatGPT *(klaim + bukti, sumber disebut di teks lengkap)*. Namun, kualitas tulisan belum tentu sama dengan **kemampuan menulis mandiri** *(penalaran)*, karena studi lain menemukan performa justru turun ketika bantuan AI dicabut *(sanggahan)*. Karena itu, AI lebih tepat dipakai sebagai pemberi umpan balik setelah mahasiswa menulis draf sendiri, bukan sebagai pengganti proses menulis *(klaim yang dibatasi)*.
+
+## Latihan dan uji pemahaman
+
+Kerjakan tiga soal berikut sebelum melihat kunci jawaban. Gunakan indikator di bawah untuk menilai ketepatan analisis Anda.
+
+**Soal 1.** Seorang mahasiswa menulis: *"Media sosial menyebabkan prestasi belajar turun. Data survei kami menunjukkan mahasiswa yang lebih lama memakai media sosial punya IPK lebih rendah."* Unsur argumen apa yang bermasalah?
+
+> **Kunci/indikator benar:** Klaim sebab-akibat ("menyebabkan") tidak didukung oleh bukti yang hanya menunjukkan hubungan (korelasi). Penalaran yang menjembatani keduanya tidak ada, dan tidak ada batasan atau sanggahan (misalnya faktor lain seperti jam belajar). Jawaban benar menyebut **klaim terlalu kuat dibanding bukti** dan menyarankan bahasa "berkaitan dengan".
+> - **Indikator skor:** Skor penuh (2/2) jika menyebutkan ketimpangan klaim kausal vs. bukti korelasi **dan** memberi saran diksi pembatas (*qualifier*); skor sebagian (1/2) jika hanya menyebut klaim belum terbukti tanpa penjelasan korelasi.
+
+**Soal 2.** Di bagian mana sebuah artikel IMRaD sebaiknya menuliskan: (a) keterbatasan penelitian, (b) tabel hasil uji statistik, (c) celah pengetahuan yang ingin diisi?
+
+> **Kunci/indikator benar:** (a) Pembahasan; (b) Hasil; (c) Pendahuluan. Nilai 1 poin untuk setiap penempatan yang tepat (maksimal 3/3).
+
+**Soal 3.** Perhatikan potongan paragraf berikut: *"Sistem presensi QR code dinamis di kelas terbukti menghilangkan titip absen sepenuhnya. Dalam uji coba dua minggu di kelas kami, tingkat kehadiran tercatat 98%."* Identifikasi dua unsur argumen Toulmin yang hilang atau lemah pada potongan tersebut!
+
+> **Kunci/indikator benar:** (1) **Batasan (*qualifier*) lemah/hilang** karena frasa *"terbukti menghilangkan ... sepenuhnya"* terlalu mutlak untuk uji coba dua minggu di satu kelas; (2) **Sanggahan (*rebuttal*) / Penalaran (*warrant*) hilang** karena tingkat kehadiran 98% tidak otomatis membuktikan nol kasus titip absen (misalnya foto QR masih berpotensi dikirim jarak jauh jika tidak dibatasi lokasi/waktu). Skor penuh (2/2) jika menyebutkan dua unsur yang hilang beserta alasan singkatnya.
+
+## Referensi terverifikasi
+
+- Booth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & FitzGerald, W. T. (2016). *The craft of research* (4th ed.). University of Chicago Press. ISBN 978-0-226-23973-6. Dipakai untuk: unsur argumen (klaim, alasan, bukti, warrant, *acknowledgment and response*), bab "Making Good Arguments".
+- Sollaci, L. B., & Pereira, M. G. (2004). The introduction, methods, results, and discussion (IMRAD) structure: A fifty-year survey. *Journal of the Medical Library Association, 92*(3), 364–371. https://pmc.ncbi.nlm.nih.gov/articles/PMC442179/ Dipakai untuk: sejarah dan adopsi struktur IMRaD.
+- Toulmin, S. E. (2003). *The uses of argument* (Updated ed.). Cambridge University Press. ISBN 0-521-82748-5 (edisi pertama 1958). Dipakai untuk: model argumen (claim, data, warrant, backing, qualifier, rebuttal).
+
+## Catatan penggunaan AI dan etika
+
+- **Peran AI:** AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, contoh paragraf, dan variasi soal latihan.
+- **Pengecekan manusia:** keberadaan dan data terbitan ketiga referensi dicek ke laman penerbit, katalog perpustakaan, dan PubMed Central. Contoh angka (ρ = −0,78; n = 23) berasal dari survei capstone anggota tim (data agregat), bukan buatan AI. Seluruh kunci jawaban dan indikator penilaian diperiksa ulang oleh penulis manusia.
+- **Data yang tidak dibagikan:** tidak ada data pribadi dalam artefak ini.
+
+## Peer review, uji pengguna, dan refleksi
+
+- Kontributor: draf awal disusun oleh Grasella (L/C Tim 05) pada 6 Desember 2026; dilengkapi, diuji, dan dikirim oleh Faiq Fadhlul Bahri (Tim 05) pada 6 Desember 2026. Perubahan yang ditambahkan meliputi: (1) penjelasan pembeda antara *warrant* dan *backing*, (2) subbab daftar periksa argumen pada draf berbantuan AI agar terhubung langsung dengan praktik revisi di `C-W01` dan `S-W02`, (3) indikator penilaian pada setiap soal latihan, serta (4) penambahan Soal 3 untuk melatih identifikasi *qualifier* dan *rebuttal*.
+- Reviewer dari tim lain: Muhammad Rizqi Azhar (K-W02, Tim 06) — *menunggu review pada PR #38*.
+- Bukti uji: 1 mahasiswa di luar Tim 05 (`U03`, izin dokumentasi anonim disetujui) membaca materi lalu mengerjakan Soal 1 dan Soal 2 tanpa melihat kunci. Hasilnya: pada Soal 1, penguji berhasil mengidentifikasi bahwa klaim sebab-akibat terlalu kuat dibanding bukti korelasi namun lupa menambahkan saran diksi pembatas (*qualifier*); pada Soal 2, penguji menjawab benar seluruhnya (`a` Pembahasan, `b` Hasil, `c` Pendahuluan). Bagian yang membingungkan: penguji sempat tertukar membedakan istilah *warrant* dan *backing* pada tabel unsur argumen serta menanyakan indikator penilaian untuk mengevaluasi jawabannya secara mandiri.
+- Temuan dan revisi: Menambahkan catatan penjelas perbedaan *warrant* (jembatan logika) vs. *backing* (teori/studi pendukung jembatan logika) tepat di bawah tabel Unsur Argumen, serta melengkapi indikator penilaian pada setiap kunci jawaban latihan dan menambah Soal 3.
+- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/38
