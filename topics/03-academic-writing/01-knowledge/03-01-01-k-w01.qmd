@@ -6,38 +6,95 @@ type: "knowledge"
 theme: "writing"
 owner: "Tim 05"
 priority: P0
-status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+status: in-review
+ai_usage: "AI generatif dipakai untuk membantu menyusun kerangka penjelasan, tabel, contoh paragraf, dan variasi soal latihan; seluruh konsep, sitasi referensi, serta hasil uji pengguna diperiksa dan disunting langsung oleh penulis manusia."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **struktur karya ilmiah dan argumentasi** dan memeriksa contoh.]
+
+Setelah mempelajari materi ini, peserta mampu:
+
+1. Menjelaskan fungsi setiap bagian utama karya ilmiah (pendahuluan, metode, hasil, pembahasan/kesimpulan) dan esai argumentatif.
+2. Mengidentifikasi unsur argumen dalam satu paragraf: **klaim**, **alasan/bukti**, **penalaran (warrant)**, **batasan (qualifier)**, dan **tanggapan atas sanggahan**.
+3. Memeriksa draf (termasuk draf yang dibantu AI) untuk menemukan klaim yang belum punya bukti, lompatan penalaran, atau generalisasi berlebihan.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Banyak mahasiswa bisa menghasilkan teks yang lancar, apalagi dengan bantuan AI, tetapi kesulitan menyusun **argumen** yang meyakinkan. Gejala yang sering muncul:
+
+- Tulisan berisi rangkaian informasi, bukan argumen: tidak jelas apa yang ingin dibuktikan.
+- Klaim besar tanpa bukti, atau bukti tanpa penjelasan mengapa bukti itu mendukung klaim.
+- Struktur antarbagian tidak nyambung: hasil tidak menjawab pertanyaan di pendahuluan.
+- Draf AI terlihat rapi, tetapi klaimnya tidak bisa ditelusuri ke sumber atau menyimpulkan sebab-akibat dari studi korelasional (lihat studi kasus [C-W01](../04-case-studies/03-04-01-c-w01.qmd)).
+
+Memahami struktur dan unsur argumen membantu mahasiswa menilai tulisannya sendiri, bukan hanya menilai apakah kalimatnya enak dibaca.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Struktur karya ilmiah
+
+Artikel penelitian umumnya mengikuti pola **IMRaD** (*Introduction, Methods, Results, and Discussion*). Pola ini menjadi standar di jurnal kedokteran sejak sekitar tahun 1980-an (Sollaci & Pereira, 2004) dan banyak dipakai juga di bidang lain.
+
+| Bagian | Pertanyaan yang dijawab | Isi utama |
+| --- | --- | --- |
+| **Pendahuluan** | Mengapa ini penting? Apa yang ingin diketahui? | Latar belakang, celah pengetahuan, pertanyaan/tujuan penelitian, tesis |
+| **Metode** | Bagaimana jawabannya dicari? | Desain, data/partisipan, instrumen, analisis |
+| **Hasil** | Apa yang ditemukan? | Temuan apa adanya (angka, tabel, grafik), tanpa tafsiran panjang |
+| **Pembahasan** | Apa artinya? | Tafsiran, perbandingan dengan penelitian lain, keterbatasan, implikasi |
+| **Kesimpulan** | Jadi, apa jawabannya? | Jawaban atas pertanyaan penelitian dan rekomendasi |
+
+Untuk **esai argumentatif** atau makalah tanpa data sendiri, strukturnya biasanya: pendahuluan dengan **tesis** → beberapa bagian isi yang masing-masing membela satu klaim pendukung → bagian yang menanggapi pandangan berlawanan → kesimpulan.
+
+**Tesis** adalah satu kalimat yang menyatakan posisi utama tulisan. Semua bagian lain harus mendukung, menjelaskan, atau membatasi tesis ini.
+
+### 2. Unsur argumen
+
+Model argumen Toulmin (2003) dan pengembangannya dalam *The Craft of Research* (Booth et al., 2016) memecah argumen menjadi unsur-unsur berikut:
+
+| Unsur | Pertanyaan pembaca | Contoh |
+| --- | --- | --- |
+| **Klaim** (*claim*) | Apa yang ingin kamu buktikan? | "Memakai AI untuk menulis draf berkaitan dengan rendahnya rasa percaya diri menulis tanpa AI." |
+| **Alasan dan bukti** (*data/grounds*) | Apa dasarnya? | "Dalam survei 23 pengguna AI, korelasi keduanya ρ = −0,78." |
+| **Penalaran** (*warrant*) | Mengapa bukti itu mendukung klaim? | "Jika menulis draf terus dialihkan ke AI, mahasiswa jarang berlatih menyusun argumen sendiri." |
+| **Dukungan penalaran** (*backing*) | Mengapa penalaran itu bisa dipercaya? | "Studi eksperimen lain menunjukkan pola serupa saat bantuan AI dicabut." |
+| **Batasan** (*qualifier*) | Seberapa yakin? Berlaku di mana? | "…setidaknya pada sampel kecil mahasiswa ini, dan belum membuktikan sebab-akibat." |
+| **Sanggahan dan tanggapan** (*rebuttal*) | Bagaimana dengan pandangan lain? | "Bisa jadi mahasiswa yang memang kurang percaya diri lebih memilih AI. Survei ini tidak bisa memastikan arah hubungannya." |
+
+**Catatan perbedaan *warrant* dan *backing*:** *Warrant* adalah prinsip logika umum yang menghubungkan bukti spesifik ke klaim (jembatan logika), sedangkan *backing* adalah otoritas, teori, atau penelitian terdahulu yang memvalidasi bahwa prinsip jembatan logika tersebut memang berlaku. Argumen yang kuat tidak harus memuat semua unsur di setiap paragraf, tetapi **klaim, bukti, dan penalaran** sebaiknya selalu ada.
+
+### 3. Daftar periksa argumen pada draf berbantuan AI
+
+Sebelum merevisi paragraf (terutama yang dihasilkan atau dirapikan oleh AI), periksa empat hal berikut:
+
+1. **Kesesuaian bagian IMRaD:** Apakah kalimat interpretasi atau rekomendasi tidak sengaja masuk ke bagian **Hasil**?
+2. **Proporsi klaim vs. bukti:** Apakah klaim memakai kata kausal (*"menyebabkan"*, *"meningkatkan secara pasti"*), padahal buktinya hanya survei potong-lintang (*cross-sectional*) atau korelasi?
+3. **Jembatan penalaran (*warrant*):** Jika bukti dan klaim dibaca berurutan, apakah hubungan logis keduanya sudah tertulis eksplisit, atau pembaca dipaksa menebak sendiri?
+4. **Kehadiran batasan (*qualifier*):** Apakah kalimat menggunakan kata mutlak (*"semua"*, *"selalu"*, *"setiap"*) yang perlu dipersempit ruang lingkupnya?
+
+### 4. Istilah dan batasan
+
+- **Klaim ≠ fakta.** Klaim adalah pernyataan yang masih perlu dibuktikan.
+- **Bukti ≠ sumber.** Menyebut sumber tidak otomatis menjadi bukti; yang menjadi bukti adalah isi sumber yang relevan dengan klaim.
+- **Penalaran sering tidak tertulis.** Penulis menganggapnya jelas, padahal pembaca belum tentu sepaham.
+- IMRaD adalah pola umum, bukan aturan mutlak. Selalu ikuti format yang diminta dosen atau jurnal.
+
+### 5. Miskonsepsi umum
+
+| Miskonsepsi | Yang benar |
+| --- | --- |
+| "Makin banyak kutipan, makin kuat argumennya." | Kutipan harus relevan dan dijelaskan kaitannya dengan klaim. |
+| "Tulisan yang lancar pasti argumennya bagus." | Kelancaran bahasa dan kekuatan argumen adalah dua hal berbeda. AI sangat lancar, tetapi bisa tanpa bukti. |
+| "Mengakui keterbatasan melemahkan tulisan." | Batasan dan tanggapan atas sanggahan justru membuat tulisan lebih dipercaya. |
+| "Hasil dan pembahasan itu sama." | Hasil melaporkan temuan; pembahasan menafsirkannya. |
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
 
-## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
-
-## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
-
-## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
-
-## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
-
-## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
-
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+```{mermaid}
+flowchart TD
+  T["Tesis<br/>(posisi utama tulisan)"] --> K1["Klaim pendukung 1"]
+  T --> K2["Klaim pendukung 2"]
+  T --> K3["Klaim pendukung 3"]
+  K1 --> B["Bukti<br/>(data, temuan, kutipan relevan)"]
+  B --> W["Penalaran (Warrant)<br/>(mengapa bukti mendukung klaim)"]
+  W --> Q["Batasan (Qualifier)<br/>(seberapa yakin, berlaku di mana)"]
+  Q --> R["Sanggahan & tanggapan"]
